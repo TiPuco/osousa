@@ -1,5 +1,12 @@
+<style>
+.hero-wrap{display:flex;align-items:center;justify-content:center;gap:1.25rem;width:100%}
+.hero-side{flex:0 0 auto;height:170px;width:auto}
+@media (max-width:768px){.hero-side{display:none}}
+</style>
 <div class="profile">
     {{- with site.Params.profileMode }}
+    <div class="hero-wrap">
+    <img class="hero-side" src="{{ "img/hero-avatar.svg" | absURL }}" alt="" aria-hidden="true">
     <div class="profile_inner">
         {{- if .imageUrl -}}
         {{- $img := "" }}
@@ -54,6 +61,8 @@
             {{- end }}
         </div>
         {{- end }}
+    </div>
+    <img class="hero-side" src="{{ "img/hero-rack.svg" | absURL }}" alt="" aria-hidden="true">
     </div>
     {{- end}}
 </div>
