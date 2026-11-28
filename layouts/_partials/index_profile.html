@@ -1,12 +1,14 @@
 <style>
 .hero-wrap{display:flex;align-items:center;justify-content:center;gap:1.25rem;width:100%}
-.hero-side{flex:0 0 auto;height:170px;width:auto}
-@media (max-width:768px){.hero-side{display:none}}
+.profile img.hero-side{flex:0 0 auto;width:auto;border-radius:0;transform:none}
+.profile img.hero-avatar{height:210px}
+.profile img.hero-gear{height:200px}
+@media (max-width:768px){.profile img.hero-side{display:none}}
 </style>
 <div class="profile">
     {{- with site.Params.profileMode }}
     <div class="hero-wrap">
-    <img class="hero-side" src="{{ "img/hero-avatar.svg" | absURL }}" alt="" aria-hidden="true">
+    <img class="hero-side hero-avatar" src="{{ "img/hero-avatar.svg" | absURL }}" alt="" aria-hidden="true">
     <div class="profile_inner">
         {{- if .imageUrl -}}
         {{- $img := "" }}
@@ -62,7 +64,7 @@
         </div>
         {{- end }}
     </div>
-    <img class="hero-side" src="{{ "img/hero-rack.svg" | absURL }}" alt="" aria-hidden="true">
+    <img class="hero-side hero-gear" src="{{ "img/hero-rack.svg" | absURL }}" alt="" aria-hidden="true">
     </div>
     {{- end}}
 </div>
