@@ -20,6 +20,9 @@ new to learn, document, and share.
 
 ## What to expect here
 
+- Projects
+- Writeups on general lifestyle topics
+- Writeups on music and Hi-Fi stuff
 - Writeups on security topics, tools, and techniques
 - Notes from training and certifications
 - Observations from working in security within critical infrastructure
