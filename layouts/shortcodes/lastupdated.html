@@ -1,1 +1,13 @@
-{{ .Page.GitInfo.AuthorDate.Format "2 January 2006" }}
+{{- $date := "" -}}
+{{- $pdfPath := "static/cv/osvaldo_sousa_cv.pdf" -}}
+{{- if fileExists $pdfPath -}}
+  {{- with findRESubmatch `/ModDate ?\(D:(\d{4})(\d{2})(\d{2})` (readFile $pdfPath) 1 -}}
+    {{- $m := index . 0 -}}
+    {{- $date = time (printf "%s-%s-%s" (index $m 1) (index $m 2) (index $m 3)) -}}
+  {{- end -}}
+{{- end -}}
+{{- if $date -}}
+{{- $date.Format "2 January 2006" -}}
+{{- else -}}
+{{- .Page.GitInfo.AuthorDate.Format "2 January 2006" -}}
+{{- end -}}
