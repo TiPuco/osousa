@@ -25,7 +25,7 @@ params:
   author: "Osvaldo de Sousa"
   defaultTheme: dark
   disableThemeToggle: false
-  comments: true
+  comments: false
   ShowReadingTime: true
   ShowShareButtons: false
   ShowPostNavLinks: true
