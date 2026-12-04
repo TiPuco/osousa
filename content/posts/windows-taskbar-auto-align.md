@@ -62,6 +62,14 @@ Then the practical tests:
 | Change alignment by hand | Stays put ✅ |
 | Reboot while docked | Center ✅ |
 
+## Update: v1.1, a Proper Tray App
+
+Windows 11 also dropped the old "always show all tray icons" option: every new app's icon lands hidden behind the `^` arrow. Version 1.1 can manage that too, and it ties in with docking: on the big monitor every tray icon is shown, and when I undock, the ones it unhid are tucked away again. It remembers exactly which icons it changed, so anything I showed myself stays put.
+
+It also has its own tray icon now, a tiny screen whose taskbar mirrors the current alignment, with a right-click menu to switch modes, pause auto-alignment or open the log.
+
+The [v1.1.0 release notes](https://github.com/TiPuco/taskbar-auto-align/releases/tag/v1.1.0) have the full list of changes.
+
 ## Get It
 
 The script, installer and documentation are on GitHub under the MIT license:

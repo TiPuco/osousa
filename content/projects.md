@@ -28,7 +28,7 @@ Things I've built, broken, fixed and shared. Each project links to its code or t
 <div class="proj-card">
 <div class="proj-status">Released</div>
 <h3>Taskbar Auto-Align</h3>
-<p>PowerShell tool that centers the Windows 11 taskbar when an external monitor is connected and left-aligns it on the laptop screen alone. Event-driven, works with any monitor brand, on x64 and ARM64.</p>
+<p>PowerShell tray app that centers the Windows 11 taskbar when an external monitor is connected and left-aligns it on the laptop screen, and can show all tray icons while docked. Event-driven, any monitor brand, x64 and ARM64.</p>
 <div class="proj-tags"><span>PowerShell</span><span>Windows 11</span><span>Task Scheduler</span></div>
 <div class="proj-links"><a href="https://github.com/TiPuco/taskbar-auto-align" target="_blank" rel="noopener">GitHub →</a><a href="/posts/windows-taskbar-auto-align/">Read the post →</a></div>
 </div>
