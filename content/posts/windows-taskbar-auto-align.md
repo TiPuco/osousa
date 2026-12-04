@@ -70,7 +70,7 @@ It also has its own tray icon now, a tiny screen whose taskbar mirrors the curre
 
 The [v1.1.0 release notes](https://github.com/TiPuco/taskbar-auto-align/releases/tag/v1.1.0) have the full list of changes.
 
-![The Taskbar Auto-Align tray menu, docked with the taskbar centered](/img/taskbar-auto-align-menu.png)
+<img src="/img/taskbar-auto-align-menu.png" alt="The Taskbar Auto-Align tray menu, docked with the taskbar centered" style="margin:1.5rem auto;">
 
 ## Get It
 
